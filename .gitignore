@@ -1,0 +1,13 @@
+.vs/
+Debug/
+Release/
+x64/
+ipch/
+*.obj
+*.pch
+*.pdb
+*.exe
+*.dll
+*.log
+*.tmp
+Thumbs.db
